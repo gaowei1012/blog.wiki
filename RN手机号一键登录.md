@@ -2,7 +2,7 @@
 
 > 本文使用极光认证，详见[官网](https://docs.jiguang.cn/jverification)，下面分享的是本人总结的，避免后人少踩坑
 
-#### android
+#### Android 集成
 
 1.  首先我们要在 `you_project/android/app/build.gradle` 中配置如下内容
 
@@ -48,3 +48,7 @@
 ```
 
 > 至此， `android`  相关集成工作完毕。
+
+#### Ios 集成 （待完善）
+
+#### 使用
