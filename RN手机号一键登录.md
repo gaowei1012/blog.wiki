@@ -75,3 +75,28 @@
       console.log('init:', JSON.stringify(result))
    })
 ```
+
+* 获取token，用户和后端通讯
+```javascriot
+   JVerification.getToken(5000, (result: any) =>
+      console.log('getToken:' + JSON.stringify(result))
+   );
+```
+
+* 唤起登录
+```javascript
+   // 此时，如果环境支持不出意外，那么可以看见一键登录页面
+   JVerification.login(true);
+```
+
+* 监听登录回调
+```javascript
+    useEffect(() => {
+    // 一键监听登录
+    JVerification.addLoginEventListener(LoginListener);
+    }, []);
+
+    const LoginListener=(result)=> {
+        console.log('login result:', JSON.stringify(result))
+    }
+```
