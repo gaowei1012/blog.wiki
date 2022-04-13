@@ -52,3 +52,11 @@
 #### Ios 集成 （待完善）
 
 #### 使用
+
+* 检查是否支持
+
+```javascript
+    JVerification.checkLoginEnable(result => {
+        console.log('checkLoginEnable:' + JSON.stringify(result))
+    })
+```
