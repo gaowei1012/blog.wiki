@@ -53,10 +53,17 @@
 
 #### 使用
 
-* 检查是否支持
+* 检查手机是否支持环境是否支持
 
 ```javascript
     JVerification.checkLoginEnable(result => {
         console.log('checkLoginEnable:' + JSON.stringify(result))
     })
+```
+
+* 初始化配置
+```javascript
+   JVerification.init(params, result => {
+      console.log('init:', JSON.stringify(result))
+   })
 ```
