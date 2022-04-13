@@ -63,7 +63,15 @@
 
 * 初始化配置
 ```javascript
-   JVerification.init(params, result => {
+   const params = {
+      time: 5000,
+      appKey: '87204wq06qwqcbcbf1aef4ae7c433', //仅iOS
+      channel: 'channel', //仅iOS
+      advertisingId: 'advertisingId', //仅iOS
+      isProduction: false, //仅iOS
+   }
+
+   JVerification.init(Platform.OS == 'ios' ? parmas : { time: 50000 }, result => {
       console.log('init:', JSON.stringify(result))
    })
 ```
